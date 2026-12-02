@@ -8,14 +8,14 @@ export default function Hero() {
         </div>
 
         <h1>
-          A Barte venceu a prova técnica. Agora é limitada pela <em>entrega</em>.
+          A Barte já provou sua capacidade técnica. O próximo desafio é escalar a <em>entrega</em>.
         </h1>
 
         <div className="hero-sub">
           <p>
-            Três mecanismos para reduzir o custo de colocar um processo financeiro em produção —
-            e para provar a redução com evidência auditável. O gargalo não é demanda: é o custo de
-            repetir o mesmo método, cliente após cliente, sem transformá-lo em componente.
+            Três mecanismos para reduzir o custo de levar processos financeiros à produção e
+            comprovar cada ganho com evidências auditáveis. O desafio não está na demanda, mas em
+            repetir o método a cada novo cliente sem transformá-lo em um componente reutilizável.
           </p>
 
           <dl className="hero-meta">

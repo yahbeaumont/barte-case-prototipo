@@ -57,7 +57,7 @@ export const PROPOSALS: Proposal[] = [
 ];
 
 export const DIAGNOSTIC = {
-  headline: 'A Barte venceu a prova técnica. Agora é limitada pela entrega.',
+  headline: 'A Barte já provou sua capacidade técnica. O próximo desafio é escalar a entrega.',
   facts: [
     { value: '14', label: 'vagas abertas, 7 em tecnologia e AI Services' },
     { value: '14%', label: 'dos CFOs confiam em IA de ponta a ponta, no benchmark citado' },
@@ -190,14 +190,6 @@ export const FAQ: FaqGroup[] = [
       {
         q: 'Agente interno de contexto vira lixo desatualizado.',
         a: 'Só indexa o que passa por review e é versionado com o blueprint. Documento morto não entra.',
-      },
-      {
-        q: 'Vamos formar gente para o mercado.',
-        a: 'Todo mundo na Barte com 2 anos é sócio com stock options. Formar aqui é reter aqui.',
-      },
-      {
-        q: 'Preferimos contratar sênior em vez de formar.',
-        a: 'Sênior não escala sozinho e custa 2x. O flywheel é o que permite contratar sênior sem que ele vire gargalo.',
       },
     ],
   },
